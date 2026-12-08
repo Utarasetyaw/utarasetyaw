@@ -41,7 +41,7 @@
 - Evaluated core business requirements for retail and financial projects to determine optimal technology stacks, frameworks, and infrastructure designs.
 - Conducted comprehensive IT system audits on third-party vendors to monitor project development and ensure strict compliance with enterprise architecture standards.
 
-**Product Manager & System Implementer** | *Cekat.AI* `(Feb 2026 - Present)`
+**Product Manager** | *Cekat.AI* `(Feb 2026 - Present)`
 - Drove product direction and managed the AI Agent roadmap, effectively balancing user needs, business objectives, and technical constraints.
 - Authored clear Product Requirements Documents (PRDs) and user stories, collaborating directly with engineering and design teams in an Agile environment.
 
