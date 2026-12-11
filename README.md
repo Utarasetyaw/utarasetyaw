@@ -33,17 +33,17 @@
 
 <h3 align="left">💼 Experience</h3>
 
-**IT Auditor** | *PT. Abrisam Mitra Optima* `(May 2026 - Present)`
-- Executed in-depth IT audits to assess system integrity, security, and operational efficiency across diverse client business functions.
-- Evaluated client technology infrastructures to identify vulnerabilities, mitigate technological risks, and ensure strict compliance with industry standards.
+**Senior System Architect & IT Auditor** | *Pristama Inotech Jayalestari* `(May 2025 - Dec 2025)`
+- Evaluated core business requirements for retail and financial projects to choose the technology stack, frameworks, and infrastructure.
+- Audited third-party vendors as they built, checking that project work stayed inside the enterprise architecture standards.
 
-**Senior System Architect & IT Auditor** | *Pristama Inotech Jayalestari* `(Jun 2024 - Present)`
-- Evaluated core business requirements for retail and financial projects to determine optimal technology stacks, frameworks, and infrastructure designs.
-- Conducted comprehensive IT system audits on third-party vendors to monitor project development and ensure strict compliance with enterprise architecture standards.
+**Fullstack Developer** | *Pristama Inotech Jayalestari* `(Sep 2024 - May 2025)`
+- Shipped features end to end for retail and financial projects, from the service layer through the interface those teams worked in.
+- Kept vendor work on the same data and quality bar as the internal build, so outsourced pieces fit the product instead of sitting beside it.
 
-**Product Manager** | *Cekat.AI* `(Feb 2026 - Present)`
-- Drove product direction and managed the AI Agent roadmap, effectively balancing user needs, business objectives, and technical constraints.
-- Authored clear Product Requirements Documents (PRDs) and user stories, collaborating directly with engineering and design teams in an Agile environment.
+**Head of Information Technology** | *Polistic Collective* `(Jan 2024 - Feb 2024)`
+- Oversaw the technology roadmap and digital content strategy, and built partnerships that brought in funding and investor backing.
+- Expanded collaboration with regional tech companies in Malang, speeding IoT product development and increasing project opportunities by 10%.
 
 ---
 
