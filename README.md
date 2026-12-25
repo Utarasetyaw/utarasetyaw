@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Utara Setya Wardaya</h1>
 <h3 align="left">IT Architect, Budgeting & Systems Audit</h3>
 
-<p align="left">Senior System Architect, Researcher, and Tech Entrepreneur specializing in impact-driven digital ecosystems. Founder of Reetech.id, Pinterjualan.id, and Satulini.xyz, with comprehensive expertise spanning advanced system design, project budgeting, and IT system auditing</p>
+<p align="left">I design and build impact-driven digital systems with a strong focus on system architecture, AI, and technical research. My work centers on advanced system design, AI solutions, and enterprise technology. I have delivered 20+ projects and hold a Google TensorFlow Developer Certification.</p>
 
 ###
 
@@ -33,11 +33,11 @@
 
 <h3 align="left">💼 Experience</h3>
 
-**Senior System Architect & IT Auditor** | *Pristama Inotech Jayalestari* `(May 2025 - Dec 2025)`
+**Lead System Architect (AI Projects)** | *Pristama Inotech Jayalestari* `(Jul 2025 - Dec 2025)`
 - Evaluated core business requirements for retail and financial projects to choose the technology stack, frameworks, and infrastructure.
 - Audited third-party vendors as they built, checking that project work stayed inside the enterprise architecture standards.
 
-**Fullstack Developer** | *Pristama Inotech Jayalestari* `(Sep 2024 - May 2025)`
+**Project Manager & Solution Architect** | *Pristama Inotech Jayalestari* `(Jan 2025 - Jun 2025)`
 - Shipped features end to end for retail and financial projects, from the service layer through the interface those teams worked in.
 - Kept vendor work on the same data and quality bar as the internal build, so outsourced pieces fit the product instead of sitting beside it.
 
