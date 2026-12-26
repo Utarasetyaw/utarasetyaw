@@ -34,16 +34,16 @@
 <h3 align="left">💼 Experience</h3>
 
 **Lead System Architect (AI Projects)** | *Pristama Inotech Jayalestari* `(Jul 2025 - Dec 2025)`
-- Evaluated core business requirements for retail and financial projects to choose the technology stack, frameworks, and infrastructure.
-- Audited third-party vendors as they built, checking that project work stayed inside the enterprise architecture standards.
+- Defined system architecture for AI project initiatives and set the shared technology baseline.
+- Guided model and service integration so AI capabilities fit cleanly into production systems.
 
 **Project Manager & Solution Architect** | *Pristama Inotech Jayalestari* `(Jan 2025 - Jun 2025)`
-- Shipped features end to end for retail and financial projects, from the service layer through the interface those teams worked in.
-- Kept vendor work on the same data and quality bar as the internal build, so outsourced pieces fit the product instead of sitting beside it.
+- Translated business requirements into solution architecture for multi-module systems.
+- Coordinated vendors and internal teams so delivery stayed on the same technical baseline.
 
 **Head of Information Technology** | *Polistic Collective* `(Jan 2024 - Feb 2024)`
-- Oversaw the technology roadmap and digital content strategy, and built partnerships that brought in funding and investor backing.
-- Expanded collaboration with regional tech companies in Malang, speeding IoT product development and increasing project opportunities by 10%.
+- Set the IT roadmap and prioritized technology initiatives across product and operations.
+- Aligned engineering delivery with partnership and funding goals for the IoT waste program.
 
 ---
 
