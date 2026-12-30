@@ -3,35 +3,46 @@
 
 <p align="left">I design and build impact-driven digital systems with a strong focus on system architecture, AI, and technical research. My work centers on advanced system design, AI solutions, and enterprise technology. I have delivered 20+ projects and hold a Google TensorFlow Developer Certification.</p>
 
-###
-
 <p align="left">
-  <img src="https://img.shields.io/badge/Completed_Projects-22-success?style=for-the-badge" alt="Completed Projects" />
-  <img src="https://img.shields.io/badge/Ongoing_Projects-2-informational?style=for-the-badge" alt="Ongoing Projects" />
-  <img src="https://img.shields.io/badge/Certificates-9-warning?style=for-the-badge" alt="Certificates" />
+  <img src="https://img.shields.io/badge/Projects-21%2B-success?style=for-the-badge" alt="Projects" />
+  <img src="https://img.shields.io/badge/Certificates-6-warning?style=for-the-badge" alt="Certificates" />
+  <img src="https://img.shields.io/badge/Awards-3-orange?style=for-the-badge" alt="Awards" />
   <img src="https://img.shields.io/badge/Research-2-blueviolet?style=for-the-badge" alt="Research" />
 </p>
 
-###
-
 <div align="left">
+  <a href="https://setyaw.xyz" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=PORTFOLIO&logo=googlechrome&label=&color=111827&logoColor=white&style=for-the-badge" height="25" alt="portfolio" />
+  </a>
   <a href="https://github.com/Utarasetyaw" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GITHUB&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="github logo" />
+    <img src="https://img.shields.io/static/v1?message=GITHUB&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="25" alt="github logo" />
   </a>
   <a href="https://www.linkedin.com/in/utarasw/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LINKEDIN&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
+    <img src="https://img.shields.io/static/v1?message=LINKEDIN&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="25" alt="linkedin logo" />
   </a>
   <a href="https://x.com/setyaw_xyz" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=TWITTER&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo" />
+    <img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&style=for-the-badge" height="25" alt="x logo" />
   </a>
   <a href="https://www.upwork.com/freelancers/~01bc3346bfd60ccdf8" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=UPWORK&logo=upwork&label=&color=14A800&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="upwork logo" />
+    <img src="https://img.shields.io/static/v1?message=UPWORK&logo=upwork&label=&color=14A800&logoColor=white&style=for-the-badge" height="25" alt="upwork logo" />
   </a>
 </div>
 
 ---
 
 <h3 align="left">💼 Experience</h3>
+
+**CEO & Founder** | *Red Reinder Ecosystem Enterprise Technology* `(Aug 2022 - Present)`
+- Led strategy and operations for the Reetech ecosystem spanning web, mobile, AI, and IoT products.
+- Directed product development across Pristama, Lapak Premium, Petfest, Moment Booth, Daunx, and MCSI.
+
+**Head of Tech Operations (Strategic)** | *Cekat.AI* `(Sep 2026 - Nov 2026)`
+- Led strategic tech operations across divisions so platform workflows stayed reliable.
+- Governed cross-team data and tooling pipelines used by product and operations.
+
+**Product Manager & System Integration (AI Projects)** | *Cekat.AI* `(Feb 2026 - Sep 2026)`
+- Owned the AI Agent product roadmap and turned customer needs into shippable requirements.
+- Drove system integration across model, product, and engineering workflows.
 
 **Lead System Architect (AI Projects)** | *Pristama Inotech Jayalestari* `(Jul 2025 - Dec 2025)`
 - Defined system architecture for AI project initiatives and set the shared technology baseline.
@@ -49,53 +60,63 @@
 
 <h3 align="left">🚀 Featured Projects</h3>
 
-**CMblast-Aps** | *Personal Project* `(BERJALAN)`
-> CMblast-Aps
+**[ETSI Hutama Maritim: Corporate Website & Custom CMS](https://humpusstraining.com/id)** `(Jan 2026)`
+> Corporate web presence with a tailored Content Management System (CMS) enabling independent content updates and publishing.
+- **Tech Stack:** `Next.js`, `Strapi`
 
-**Argust PM: Project Management & Process Assessment Platform** | *Pristama Inotech Jayalestari* `(BERJALAN)`
-> A web-based project management and process assessment application designed for Pristama Inotech Jaya Lestari, built to streamline operational workflows, evaluate ongoing project milestones, and standardize compliance assessment processes.
-- **Tech Stack:** `Next.js`, `Node.js`
+**[Growroom: Plant Marketplace & E-Commerce Web App](https://growroom.id/)** `(Aug 2025)`
+> E-commerce platform for plant enthusiasts featuring a dynamic product catalog and streamlined digital checkout pipeline.
+- **Tech Stack:** `Next.js`, `NestJS`, `PostgreSQL`
 
-**Narapati Flora: Plant News & Event Management Platform** | *Narapati* `(SELESAI)`
-> Developed an online portal for Narapati Flora that serves as a central information hub for the botanical community, connecting users through dynamic plant industry news and real-time event schedules.
-- **Tech Stack:** `Next.js`, `Express.js`
+**[Pristama: Enterprise Management CMS & Operations Platform](https://pristama.com)** `(Mar 2025)`
+> Centralized web platform for company asset tracking, inventory control, and internal operational workflows.
+- **Tech Stack:** `React`, `Node.js`, `PostgreSQL`, `Tailwind CSS`
 
-**Growroom - Plant Marketplace & E-Commerce Web App** | *Growroom* `(SELESAI)`
-> A dedicated e-commerce platform designed to connect plant enthusiasts with a premium selection of greenery. The system features a responsive layout, a dynamic product catalog, and a streamlined digital checkout pipeline.
-- **Tech Stack:** `Next.js`, `Nest.js`, `PostgreSQL`
+**[MCSI: Corporate Website & Content Management System](https://www.mcs-internasional.com/)** `(Feb 2025)`
+> Corporate portal and digital management system streamlining communications and content updates for a maritime crew management agency.
+- **Tech Stack:** `Next.js`, `Strapi`, `PHP`, `MySQL`
+
+**[GTSI: Corporate Website & Content Management System](https://gtsi.co.id)** `(Sep 2024)`
+> Official corporate website and custom CMS for PT GTS Internasional Tbk, a publicly listed gas transportation company.
+- **Tech Stack:** `React`, `Strapi`, `MySQL`
+
+**[Ojire: Mobile POS & Integrated Payment Gateway](https://ojire.technology/)** `(Feb 2024)`
+> Scalable backend infrastructure powering the Ojire mobile POS ecosystem with an integrated multi-method payment gateway.
+- **Tech Stack:** `Spring Boot`, `Java`, `MySQL`
 
 ---
 
 <h3 align="left">🎓 Education</h3>
 
 **Bangkit Academy led by Google, Tokopedia, Gojek, & Traveloka** `(Aug 2022 - Mar 2023)`
-*Machine Learning & Artificial Intelligence* 
+*Machine Learning & Artificial Intelligence*
 
 **Brawijaya University** `(2020 - 2024)`
-*Bachelor of Technology - BTech, Information Technology* *(GPA: 3.70 / 4.00 / 4.00)*
+*Bachelor of Technology - BTech, Information Technology* *(GPA: 3.70 / 4.00)*
 
 ---
 
 <h3 align="left">🏆 Certificates & Awards</h3>
 
-- 🥇 **TensorFlow Developer Certificate** - *Google*
-- 🥇 **DeepLearning.AI TensorFlow Developer** - *DeepLearning.AI*
-- 🥇 **TensorFlow: Data and Deployment** - *Coursera*
-- 🥇 **Laravel Backend Web** - *Sanbercode*
-- 🥇 **Mathematics for Machine Learning** - *Coursera*
-- 🥇 **Advance Python Data Science** - *Sanbercode*
-- 🥇 **Winner 1 Hackaton “Find IT”** - *Universitas Gajah Mada*
-- 🥇 **TOP 5 Paragon Hackathon Competition** - *Paragon Technology*
+- 📜 **[TensorFlow Developer Certificate](https://www.credential.net/4fc6f7b1-c11f-4be7-b573-0cac7beafa6a#gs.8gbb4j)** — *Google*
+- 📜 **DeepLearning.AI TensorFlow Developer** — *DeepLearning.AI*
+- 📜 **TensorFlow: Data and Deployment** — *Coursera*
+- 📜 **Mathematics for Machine Learning** — *Coursera*
+- 📜 **Laravel Backend Web** — *Sanbercode*
+- 📜 **Advance Python Data Science** — *Sanbercode*
+- 🏆 **Winner 1 Hackathon “Find IT”** — *Universitas Gadjah Mada*
+- 🏆 **TOP 5 Paragon Hackathon Competition** — *Paragon Technology*
+- 🏆 **The Final Creation Initiative “PIMNAS 34”** — *Kementerian Riset dan Teknologi*
 
 ---
 
 <h3 align="left">📚 Research & Publications</h3>
 
-**3D Slit Lamp Camera System for Post Trabeculectomy Patients** `(2021, repository.ub.ac.id)`
-> *#trabeculectomy*
+**[Facial Emotion Analysis for Evaluating the Suitability of Online Learning Modules: A Case Study on a MERN-Based Platform](https://ieeexplore.ieee.org/abstract/document/10778454)** `(2024, IEEE)`
+> *#AI #FacialDetection #MERN #MongoDB #React.js #Express.js*
 
-**Facial Emotion Analysis for Evaluating the Suitability of Online Learning Modules: A Case Study on a MERN-Based Platform** `(2024, IEEE)`
-> *#AI #Facial Detection #MERN #Mongodb #React.js #Expres.js*
+**[3D Slit Lamp Camera System for Post Trabeculectomy Patients](https://prasetya.ub.ac.id/en/kamera-3d-slit-lamp-bagi-pasien-post-trabeculectomy/)** `(2021, repository.ub.ac.id)`
+> *#trabeculectomy*
 
 ---
 
@@ -106,15 +127,15 @@
   <img src="https://img.shields.io/badge/Next.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Next.js" />
   <img src="https://img.shields.io/badge/React.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="React.js" />
   <img src="https://img.shields.io/badge/Vue.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Elecktron-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Elecktron" />
+  <img src="https://img.shields.io/badge/Electron-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Electron" />
 </div>
 <br>
 
 **Back End**
 <div align="left">
-  <img src="https://img.shields.io/badge/Node%20js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Node js" />
-  <img src="https://img.shields.io/badge/Expres.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Expres.js" />
-  <img src="https://img.shields.io/badge/Nest.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Nest.js" />
+  <img src="https://img.shields.io/badge/Node.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Express.js" />
+  <img src="https://img.shields.io/badge/NestJS-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="NestJS" />
   <img src="https://img.shields.io/badge/Laravel-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Laravel" />
   <img src="https://img.shields.io/badge/Django-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Django" />
   <img src="https://img.shields.io/badge/Flask-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Flask" />
@@ -123,10 +144,10 @@
 
 **Database**
 <div align="left">
-  <img src="https://img.shields.io/badge/Mysql-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Mysql" />
-  <img src="https://img.shields.io/badge/Postgresql-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Postgresql" />
-  <img src="https://img.shields.io/badge/Monggodb-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Monggodb" />
-  <img src="https://img.shields.io/badge/Cromadb-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Cromadb" />
+  <img src="https://img.shields.io/badge/MySQL-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/ChromaDB-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="ChromaDB" />
 </div>
 <br>
 
@@ -137,22 +158,20 @@
 </div>
 <br>
 
-**DataScience And Machine Learning Languange And Tools**
+**Data Science & Machine Learning**
 <div align="left">
-  <img src="https://img.shields.io/badge/R%20Languange-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="R Languange" />
-  <img src="https://img.shields.io/badge/Numpy-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Numpy" />
-  <img src="https://img.shields.io/badge/%20Matploit-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt=" Matploit" />
-  <img src="https://img.shields.io/badge/%20Jupiter-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt=" Jupiter" />
-  <img src="https://img.shields.io/badge/%20Anaconda-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt=" Anaconda" />
-  <img src="https://img.shields.io/badge/%20Tensorflow-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt=" Tensorflow" />
+  <img src="https://img.shields.io/badge/R-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="R" />
+  <img src="https://img.shields.io/badge/NumPy-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Jupyter-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Anaconda-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Anaconda" />
+  <img src="https://img.shields.io/badge/TensorFlow-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="TensorFlow" />
 </div>
 <br>
 
-**CI & CD**
+**CI/CD & Observability**
 <div align="left">
   <img src="https://img.shields.io/badge/Grafana-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Prometeus-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Prometeus" />
-  <img src="https://img.shields.io/badge/Jenskins-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Jenskins" />
+  <img src="https://img.shields.io/badge/Prometheus-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Jenkins-F3F4F6?style=flat&logoColor=black&labelColor=F3F4F6&color=F3F4F6" alt="Jenkins" />
 </div>
-<br>
-
